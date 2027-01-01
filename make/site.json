@@ -1,0 +1,10 @@
+{
+  "description": "Detect fraudulent internship and job postings using AI-powered NLP to help job seekers identify and avoid scams quickly and reliably.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
